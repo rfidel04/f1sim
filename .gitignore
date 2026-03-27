@@ -1,0 +1,6 @@
+f1sim
+*.o
+*.a
+*.out
+build/
+.DS_Store
