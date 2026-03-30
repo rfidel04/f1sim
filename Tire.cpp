@@ -27,8 +27,8 @@
         
         if (degradation >= 1.0){
 
-            uniform_real_distribution<double> dist(1,10);
-            int n = dist(gen);
+            uniform_real_distribution<double> dist(0,10);
+            double n = dist(gen);
 
             if (degradation < 1.2 && n <= 1){
                 isUsable = false;

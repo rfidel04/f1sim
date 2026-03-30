@@ -7,7 +7,9 @@
 enum TireCompound{  //Enum to define a type that can only be this set of values
     SOFT,
     MEDIUM,
-    HARD
+    HARD,
+    WET,
+    INTER
 };
 
 class Tire{
