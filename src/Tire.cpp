@@ -1,5 +1,5 @@
     //Tire.cpp
-    #include "Tire.h"
+    #include "../include/Tire.h"
 
     using namespace std;
 

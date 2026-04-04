@@ -1,6 +1,6 @@
 //Weather.cpp
 
-#include "Weather.h"
+#include "../include/Weather.h"
 
 const double drizzleToRain = 0.4;
 const double drizzleToClear= 0.2;
